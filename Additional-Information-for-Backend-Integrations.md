@@ -15,8 +15,7 @@ In summary, the following must be sent with requests originating server side (ba
 
 ## Query parameters
 * `i` and `s` (**Mandatory**)
-    * The `i` (client) and `s` (session) parameters live in the browser's cookies and are sent along with all requests. You should be able to grab them from the `ConstructorioID_client_id` and `ConstructorioID_session_id` cookies
-* `origin_referrer`
+    * The `i` (client) and `s` (session) parameters live in the browser's cookies and are sent along with all requests. You should be able to grab them from the `ConstructorioID_client_id` and `ConstructorioID_session_id` cookies, respectively
     * The page URL of the originating client side request
 * `ui`
     * A unique internal identifier for a logged-in customer
