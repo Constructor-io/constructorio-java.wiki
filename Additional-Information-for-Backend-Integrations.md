@@ -28,11 +28,13 @@ Requests must also be pinned to a single data center. In order to do this, we’
 
 ## Java Snippets
 
-The subdomain and constructor token is set during the instantiation of the Java client:
+### Request Domain & Constructor Token
+The request domain and constructor token are set during the instantiation of the Java client:
 ```
 ConstructorIO constructor = new ConstructorIO("tok_12345678", "key_0987654", true, "subdomain.cnstrc.com", "x-cnstrc-token-85927ad98f0a82as14")
 ```
 
+### User information and details
 Information about the user will live in the `UserInfo` objects. Here is an example on how to create one and set the different properties:
 
 ```
