@@ -21,7 +21,7 @@ In summary, here are the fields that should be sent with all requests originatin
 * User ID
     * A unique internal identifier for a logged-in customer
 
-Requests must also be pinned to a single data center. In order to do this, we’ll provide a specific subdomain which you’ll use to interact with Constructor’s API. That is, all calls will be sent to https://[subdomain].cnstrc.com, where [subdomain] is a string that will be provided to you by your integrations engineer. Note, this does not apply to calls to update catalogs.
+Requests must also be pinned to a single data center. In order to do this, we’ll provide a specific subdomain which you’ll use to interact with Constructor’s API. That is, all calls will be sent to `https://[subdomain].cnstrc.com`, where `[subdomain]` is a string that will be provided to you by your integrations engineer. Note, this does not apply to calls to update catalogs.
 
 ## Java Snippets
 
