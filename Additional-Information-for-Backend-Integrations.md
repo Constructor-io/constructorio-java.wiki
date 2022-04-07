@@ -32,7 +32,7 @@ ConstructorIO constructor = new ConstructorIO("tok_12345678", "key_0987654", tru
 Information about the user will live in the `UserInfo` objects. Here is an example on how to create one and set the different properties:
 
 ```
-// Setting the session and client id
+// Setting the session and client id (The session id should be an integer)
 UserInfo userInfo = new UserInfo(5, "client-id-1123123");
 
 // Setting the user id (for logged in users)
