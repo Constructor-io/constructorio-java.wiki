@@ -39,9 +39,18 @@ ConstructorIO constructor = new ConstructorIO("tok_12345678", "key_0987654", tru
 Information about the user will live in the `UserInfo` objects. Here is an example on how to create one and set the different properties:
 
 ```
-UserInfo userInfo = new UserInfo(5, "device-id-1123123");
+// Setting the session and client id
+UserInfo userInfo = new UserInfo(5, "client-id-1123123");
+
+// Setting the user id (for logged in users)
 userInfo.setUserId("user-id-1A8r9c663D7C")
+
+// Setting the forwarded for
 userInfo.setForwardedFor("30.19.91.1, 293.19.20.21, 90.28.39.22")
+
+// Setting the user agent
 userInfo.setUserAgent("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/99.0.4844.84 Safari/537.36")
+
+// Making a request with the user info
 SearchResponse response = constructor.search(request, userInfo);
 ```
