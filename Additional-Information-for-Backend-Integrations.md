@@ -7,17 +7,14 @@ In order to power personalization, an anonymous user identifier and session iden
 
 In summary, here are the fields that should be sent with all requests originating server side (back-end integrations):
 
-## HTTP headers
 * Forwarded For (**Mandatory**) 
     * Containing the IP of the origin request from the users browser.
 * Constructor Token (**Mandatory**)
     * A unique string supplied by Constructor to be transmitted with requests originating from the back-end. This value should be treated as sensitive information and never exposed client side.
-* User Agent
-    * Containing the User-Agent of the origin request from the users browser
-
-## Query parameters
 * Client ID & Session ID (**Mandatory**)
     * The client and session id parameters live in the browser's cookies and are sent along with all requests. You should be able to grab them from the `ConstructorioID_client_id` and `ConstructorioID_session_id` cookies, respectively
+* User Agent
+    * Containing the User-Agent of the origin request from the users browser
 * User ID
     * A unique internal identifier for a logged-in customer
 
