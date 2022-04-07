@@ -29,7 +29,7 @@ Requests must also be pinned to a single data center. In order to do this, we’
 ## Java Snippets
 
 #### Request Domain & Constructor Token
-The request domain and constructor token are set during the instantiation of the Java client:
+The request domain and constructor token are set during the instantiation of the Java client. Here's an example of how that looks like:
 ```
 ConstructorIO constructor = new ConstructorIO("tok_12345678", "key_0987654", true, "subdomain.cnstrc.com", "x-cnstrc-token-85927ad98f0a82as14")
 ```
