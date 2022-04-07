@@ -8,11 +8,11 @@ In order to power personalization, an anonymous user identifier and session iden
 In summary, here are the fields that should be sent with all requests originating server side (back-end integrations):
 
 ## HTTP headers
-* `X-Forwarded-For` (**Mandatory**) 
+* Forwarded For (**Mandatory**) 
     * Containing the IP of the origin request from the users browser.
-* `x-cnstrc-token` (**Mandatory**)
+* Constructor Token (**Mandatory**)
     * A unique string supplied by Constructor to be transmitted with requests originating from the back-end. This value should be treated as sensitive information and never exposed client side.
-* `User-Agent`
+* User Agent
     * Containing the User-Agent of the origin request from the users browser
 
 ## Query parameters
