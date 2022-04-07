@@ -18,6 +18,7 @@ In summary, here are the fields that should be sent with all requests originatin
 ## Query parameters
 * `i` and `s` (**Mandatory**)
     * The `i` (client) and `s` (session) parameters live in the browser's cookies and are sent along with all requests. You should be able to grab them from the `ConstructorioID_client_id` and `ConstructorioID_session_id` cookies, respectively
+* `origin_referrer`
     * The page URL of the originating client side request
 * `ui`
     * A unique internal identifier for a logged-in customer
