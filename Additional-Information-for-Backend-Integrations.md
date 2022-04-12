@@ -24,14 +24,14 @@ In summary, here are the fields that should be sent with all requests originatin
 
 #### Setting the host & Constructor token
 The request domain and constructor token are set during the instantiation of the Java client. Here's an example of how that looks like:
-```
+```java
 ConstructorIO constructor = new ConstructorIO("tok_12345678", "key_0987654", true, "subdomain.cnstrc.com", "x-cnstrc-token-85927ad98f0a82as14")
 ```
 
 #### Setting user information and details
 Information about the user will live in the `UserInfo` objects. Here is an example on how to create one and set the different properties:
 
-```
+```java
 // Setting the session and client id (The session id should be an integer)
 UserInfo userInfo = new UserInfo(5, "client-id-1123123");
 
