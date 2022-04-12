@@ -7,18 +7,18 @@ In order to power personalization, an anonymous user identifier and session iden
 
 In summary, here are the fields that should be sent with all requests originating server side (back-end integrations):
 
+* Client ID & Session ID (**Mandatory**)
+    * The client and session id parameters live in the browser's cookies and are sent along with all requests. You should be able to grab them from the `ConstructorioID_client_id` and `ConstructorioID_session_id` cookies, respectively
 * Forwarded For (**Mandatory**) 
     * Containing the IP of the origin request from the users browser.
 * Constructor Token (**Mandatory**)
     * A unique string supplied by Constructor to be transmitted with requests originating from the back-end. This value should be treated as sensitive information and never exposed client side.
-* Client ID & Session ID (**Mandatory**)
-    * The client and session id parameters live in the browser's cookies and are sent along with all requests. You should be able to grab them from the `ConstructorioID_client_id` and `ConstructorioID_session_id` cookies, respectively
+* Subdomain (**Mandatory**)
+    * Requests must also be pinned to a single data center. In order to do this, we’ll provide a specific subdomain which you’ll use to interact with Constructor’s API. That is, all calls will be sent to `https://[subdomain].cnstrc.com`, where `[subdomain]` is a string that will be provided to you by your integrations engineer. Note, this does not apply to calls to update catalogs.
 * User Agent
     * Containing the User-Agent of the origin request from the users browser
 * User ID
     * A unique internal identifier for a logged-in customer
-
-Requests must also be pinned to a single data center. In order to do this, we’ll provide a specific subdomain which you’ll use to interact with Constructor’s API. That is, all calls will be sent to `https://[subdomain].cnstrc.com`, where `[subdomain]` is a string that will be provided to you by your integrations engineer. Note, this does not apply to calls to update catalogs.
 
 ## Java Snippets
 
