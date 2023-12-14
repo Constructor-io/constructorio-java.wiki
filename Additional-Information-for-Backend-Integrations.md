@@ -38,7 +38,7 @@ UserInfo userInfo = new UserInfo(5, "client-id-1123123");
 // Setting the user id (for logged in users)
 userInfo.setUserId("user-id-1A8r9c663D7C")
 
-// Setting the forwarded for (this should be the ip the request originated from)
+// Setting the forwarded for (this should be the IP the request originated from)
 userInfo.setForwardedFor("30.19.91.1")
 
 // Setting the user agent
