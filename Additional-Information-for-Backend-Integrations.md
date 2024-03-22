@@ -9,6 +9,8 @@ In summary, here are the fields that should be sent with all requests originatin
 
 * Client ID & Session ID (**Mandatory**)
     * The client and session id parameters live in the browser's cookies and are sent along with all requests. You should be able to grab them from the `ConstructorioID_client_id` and `ConstructorioID_session_id` cookies, respectively
+* User ID (**Mandatory for logged-in users**)
+    * A unique internal identifier for a logged-in user. Used for cross device personalization.
 * Forwarded For (**Mandatory**) 
     * Containing the IP of the origin request from the users browser.
 * Constructor Token (**Mandatory**)
@@ -17,8 +19,6 @@ In summary, here are the fields that should be sent with all requests originatin
     * Requests must also be pinned to a single data center. In order to do this, we’ll provide a specific host which you’ll use to interact with Constructor’s API. That is, all calls will be sent to `https://[subdomain].cnstrc.com`, where `[subdomain]` is a string that will be provided to you by your integrations engineer. Note, this does not apply to calls to update catalogs.
 * User Agent
     * Containing the User-Agent of the origin request from the users browser
-* User ID
-    * A unique internal identifier for a logged-in customer
 
 ## Java Snippets
 
